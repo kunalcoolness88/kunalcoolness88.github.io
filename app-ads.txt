@@ -1,5 +1,8 @@
 google.com, pub-4709739236112151, DIRECT, f08c47fec0942fa0
 
+# InMobi (through AdMob mediation)
+inmobi.com, eee2d8e9e007491a95bc487ef0806cf6, DIRECT, 83e75a7ae333ca9d
+
 # Unity Ads (through AdMob mediation)
 unity.com, 159779820, DIRECT, 96cabb5fbdde37a7
 connekt.ai, 5585919044, RESELLER
